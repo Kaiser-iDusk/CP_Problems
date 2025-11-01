@@ -1,0 +1,45 @@
+/*******************************************************
+* Author      : SHIRSENDU
+* Handle      : omynous_
+*******************************************************/
+ 
+#include<bits/stdc++.h>
+using namespace std;
+ 
+#define int long long
+#define vi vector<int>
+#define pb push_back
+#define CODE_BY_OMYNOUS std::ios::sync_with_stdio(false); cin.tie(nullptr);
+#define all(x) x.begin(), x.end()
+ 
+const int mod = 1e9+7;
+const int maxn = 1e5 + 7; 
+int fact[maxn];
+
+int binexp(int x, int n, int m=1e9+7){
+    int ans = 1;
+    while(n>0){
+        if(n&1){
+            ans = (ans * x) % m;
+        }
+        x = (x * x) % m;
+        n >>= 1;
+    }
+    return ans;
+}
+
+void omynous(){
+    int k, n;
+    cin >> k >> n;
+
+}
+ 
+int32_t main(){
+    CODE_BY_OMYNOUS;
+    int _ = 1;
+    cin >> _;
+    while(_--){
+        omynous();
+    }
+    return 0;
+}
